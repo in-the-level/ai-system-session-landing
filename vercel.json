@@ -2,10 +2,6 @@
   "version": 2,
   "buildCommand": "npm run build",
   "outputDirectory": "out",
-  "framework": "nextjs",
-  "rewrites": [
-    { "source": "/en", "destination": "/en.html" },
-    { "source": "/pt", "destination": "/pt.html" },
-    { "source": "/es", "destination": "/es.html" }
-  ]
+  "framework": null,
+  "cleanUrls": true
 }
