@@ -1,10 +1,16 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": null,
+  "framework": null,
+  "outputDirectory": "dist",
   "cleanUrls": true,
-  "trailingSlash": false,
   "rewrites": [
-    { "source": "/", "destination": "/index.html" },
+    { "source": "/en/:path*", "destination": "/en/:path*.html" },
+    { "source": "/pt/:path*", "destination": "/pt/:path*.html" },
+    { "source": "/es/:path*", "destination": "/es/:path*.html" },
     { "source": "/en", "destination": "/en.html" },
     { "source": "/pt", "destination": "/pt.html" },
-    { "source": "/es", "destination": "/es.html" }
+    { "source": "/es", "destination": "/es.html" },
+    { "source": "/", "destination": "/index.html" }
   ]
 }
