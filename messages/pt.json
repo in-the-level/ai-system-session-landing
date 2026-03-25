@@ -1,0 +1,108 @@
+{
+  "metadata": {
+    "title": "Sessão de Sistema de IA | Workflows de Precisão",
+    "description": "Transforme um workflow de negócio em um sistema de IA funcional - ao vivo. Não ferramentas. Não teoria. Um sistema real que você pode realmente usar."
+  },
+  "nav": {
+    "brand": "SESSÃO DE SISTEMA DE IA",
+    "cta": "Candidate-se a uma Sessão",
+    "availability": "Disponibilidade limitada",
+    "approach": "Abordagem",
+    "founder": "Fundador",
+    "privacy": "Privacidade"
+  },
+  "hero": {
+    "badge": "Construção ao vivo • Sem teoria",
+    "title": "Transforme um workflow de negócio em um",
+    "titleHighlight": "sistema de IA",
+    "titleSuffix": "funcional — ao vivo.",
+    "subtitle": "Não ferramentas. Não teoria. Um sistema real que você pode realmente usar.",
+    "cta": "Candidate-se a uma Sessão",
+    "availability": "Apenas poucas sessões disponíveis por semana",
+    "practical": "Sessão ao vivo • Prática • Sem teoria",
+    "footer": "Baseado em workflows do mundo real usados por equipes e operadores"
+  },
+  "example": {
+    "title": "Exemplo: Workflow de Suporte",
+    "description": "Não falamos sobre prompts. Definimos lógica arquitetural. Seu processo manual é convertido em um sistema determinístico que executa sem desvio.",
+    "systemLogic": "Lógica do Sistema",
+    "systemLogicDesc": "Mudando de \"conversar com bots\" para construir cadeias de lógica determinísticas.",
+    "blueprint": "Blueprint do Sistema: Suporte",
+    "version": "v1.0.4 - Ao Vivo",
+    "scope": "Escopo",
+    "scopeValue": "Responder clientes com reembolso até $200",
+    "guardrails": "Limites",
+    "guardrailsValue": "Nunca emitir reembolso sem ID do pedido",
+    "evidence": "Evidência",
+    "evidenceValue": "Mostrar raciocínio antes de enviar",
+    "outputEngine": "Motor de Saída Determinístico"
+  },
+  "tension": {
+    "title": "A maioria das implementações de IA falha.",
+    "description": "Elas focam em ferramentas. Não desenham sistemas. Por isso as coisas quebram ou nunca são usadas. Esta sessão foca em estrutura, não experimentação."
+  },
+  "comparison": {
+    "mostSessions": "A maioria das sessões",
+    "thisSession": "Esta sessão",
+    "most": {
+      "tools": "Falam sobre ferramentas de IA",
+      "highLevel": "Permanecem em alto nível",
+      "noImplementation": "Não levam à implementação"
+    },
+    "this": {
+      "realWorkflow": "Foca em um workflow real",
+      "workingSystem": "Projeta um sistema funcional",
+      "executionPath": "Dá um caminho claro de execução"
+    }
+  },
+  "whoIsFor": {
+    "title": "Feito para operadores, não observadores.",
+    "founders": {
+      "title": "Fundadores",
+      "description": "Seja escalável automatizando tomada de decisão de alto contexto."
+    },
+    "operators": {
+      "title": "Operadores",
+      "description": "Remova gargalos em workflows de negócio recorrentes."
+    },
+    "developers": {
+      "title": "Desenvolvedores",
+      "description": "Arquitete lógica de IA em sistemas backend robustos e previsíveis."
+    },
+    "teams": {
+      "title": "Pequenas equipes",
+      "description": "Operem com a alavancagem de uma organização muito maior."
+    }
+  },
+  "blueprint": {
+    "title": "O blueprint de 90 minutos.",
+    "steps": {
+      "choose": {
+        "title": "Escolha o workflow",
+        "description": "Selecione um processo de negócio de alto impacto. Produção de conteúdo, triagem de leads ou suporte ao cliente. Definimos a entrada e a saída desejada."
+      },
+      "design": {
+        "title": "Projete o sistema",
+        "description": "Mapeamos os requisitos de Escopo, Limites e Evidência. Decidimos como a IA deve pensar e o que é proibido de fazer."
+      },
+      "session": {
+        "title": "Sessão ao vivo",
+        "description": "Um mergulho profundo concentrado onde construímos a lógica ao vivo. Você sai com um blueprint pronto para deploy, não apenas uma gravação."
+      }
+    }
+  },
+  "cta": {
+    "title": "Candidate-se a uma Sessão de Sistema de IA",
+    "description": "Apenas poucas sessões disponíveis. Sessões são estritamente limitadas a equipes prontas para implementação imediata.",
+    "emailLabel": "Email de Trabalho",
+    "emailPlaceholder": "nome@empresa.com",
+    "workflowLabel": "Workflow para automatizar",
+    "workflowPlaceholder": "Descreva o processo manual que você quer automatizar...",
+    "submit": "Candidate-se a uma Sessão",
+    "weekly": "Sessões limitadas disponíveis semanalmente"
+  },
+  "footer": {
+    "brand": "SESSÃO DE SISTEMA DE IA",
+    "copyright": "2024. ENGENHARIA DE PRECISÃO."
+  }
+}

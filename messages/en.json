@@ -1,0 +1,108 @@
+{
+  "metadata": {
+    "title": "AI System Session | Precision Engineered Workflows",
+    "description": "Turn one business workflow into a working AI system - live. Not tools. Not theory. A real system you can actually use."
+  },
+  "nav": {
+    "brand": "AI SYSTEM SESSION",
+    "cta": "Apply for an AI System Session",
+    "availability": "Limited availability",
+    "approach": "Approach",
+    "founder": "Founder",
+    "privacy": "Privacy"
+  },
+  "hero": {
+    "badge": "Live system build • No theory",
+    "title": "Turn one business workflow into a working",
+    "titleHighlight": "AI system",
+    "titleSuffix": "— live.",
+    "subtitle": "Not tools. Not theory. A real system you can actually use.",
+    "cta": "Apply for an AI System Session",
+    "availability": "Only a few sessions available each week",
+    "practical": "Live session • Practical • No theory",
+    "footer": "Based on real-world workflows used by teams and operators"
+  },
+  "example": {
+    "title": "Example: Support Workflow",
+    "description": "We don't talk about prompts. We define architectural logic. Your manual process is converted into a deterministic system that performs with zero drift.",
+    "systemLogic": "System Logic",
+    "systemLogicDesc": "Moving from \"chatting with bots\" to building deterministic logic chains.",
+    "blueprint": "System Blueprint: Support",
+    "version": "v1.0.4 - Live",
+    "scope": "Scope",
+    "scopeValue": "Reply to customers under $200 refund",
+    "guardrails": "Guardrails",
+    "guardrailsValue": "Never issue refund without order ID",
+    "evidence": "Evidence",
+    "evidenceValue": "Show reasoning before sending",
+    "outputEngine": "Deterministic Output Engine"
+  },
+  "tension": {
+    "title": "Most AI implementations fail.",
+    "description": "They focus on tools. They don't design systems. That's why things break or never get used. This session focuses on structure, not experimentation."
+  },
+  "comparison": {
+    "mostSessions": "Most sessions",
+    "thisSession": "This session",
+    "most": {
+      "tools": "Talk about AI tools",
+      "highLevel": "Stay high-level",
+      "noImplementation": "Don't lead to implementation"
+    },
+    "this": {
+      "realWorkflow": "Focuses on one real workflow",
+      "workingSystem": "Designs a working system",
+      "executionPath": "Gives a clear execution path"
+    }
+  },
+  "whoIsFor": {
+    "title": "Built for operators, not observers.",
+    "founders": {
+      "title": "Founders",
+      "description": "Scale yourself by automating high-context decision making."
+    },
+    "operators": {
+      "title": "Operators",
+      "description": "Remove bottlenecks in recurring business workflows."
+    },
+    "developers": {
+      "title": "Developers",
+      "description": "Architect AI logic into robust, predictable backend systems."
+    },
+    "teams": {
+      "title": "Small teams",
+      "description": "Operate with the leverage of a much larger organization."
+    }
+  },
+  "blueprint": {
+    "title": "The 90-minute blueprint.",
+    "steps": {
+      "choose": {
+        "title": "Choose workflow",
+        "description": "Select one high-impact business process. Content production, lead triage, or customer support. We define the input and the desired output."
+      },
+      "design": {
+        "title": "Design system",
+        "description": "We map the Scope, Guardrails, and Evidence requirements. We decide how the AI should think and what it's forbidden from doing."
+      },
+      "session": {
+        "title": "Live session",
+        "description": "A concentrated deep-dive where we build the logic live. You leave with a blueprint ready for deployment, not just a recording."
+      }
+    }
+  },
+  "cta": {
+    "title": "Apply for an AI System Session",
+    "description": "Only a few sessions available. Sessions are strictly limited to teams ready for immediate implementation.",
+    "emailLabel": "Work Email",
+    "emailPlaceholder": "name@company.com",
+    "workflowLabel": "Workflow to target",
+    "workflowPlaceholder": "Describe the manual process you want to automate...",
+    "submit": "Apply for an AI System Session",
+    "weekly": "Limited sessions available weekly"
+  },
+  "footer": {
+    "brand": "AI SYSTEM SESSION",
+    "copyright": "2024. PRECISION ENGINEERED."
+  }
+}
